@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Chapter Notes Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Interactive Cosmic Particle & Mesh Background -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="mesh-glow glow-1"></div>
+    <div class="mesh-glow glow-2"></div>
+    <div class="mesh-glow glow-3"></div>
+    <canvas id="bg-canvas"></canvas>
+    <div class="vignette"></div>
+  </div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="hero-badge">✨ CLASS 10 STUDY PORTAL</div>
+      <h1>Chapter Notes Hub</h1>
+      <p class="subtitle">Tap a subject below for aligned summaries, key points, and instant PDFs.</p>
+
+      <!-- TWO MAIN SUBJECT SECTION BUTTONS -->
+      <div class="subject-switcher" role="tablist" aria-label="Choose Subject Section">
+        <button type="button" class="section-btn science-btn active" data-subject="Science">
+          <span class="sec-icon">⚛️</span>
+          <span class="sec-info">
+            <span class="sec-title">Science</span>
+            <span class="sec-meta" id="science-count">12 Chapters • Ch 04 Excluded</span>
+          </span>
+          <span class="sec-arrow">→</span>
+        </button>
+
+        <button type="button" class="section-btn geography-btn" data-subject="Geography">
+          <span class="sec-icon">🌍</span>
+          <span class="sec-info">
+            <span class="sec-title">Geography</span>
+            <span class="sec-meta" id="geo-count">6 Chapters • Ch 06 Excluded</span>
+          </span>
+          <span class="sec-arrow">→</span>
+        </button>
+      </div>
+
+      <!-- Search + Show All Filter Bar -->
+      <div class="toolbar">
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input id="search-box" type="search" placeholder="Search chapters, formulas, topics..." aria-label="Search notes" />
+        </div>
+        <button type="button" id="all-btn" class="all-toggle">Show All (18)</button>
+      </div>
+    </header>
+
+    <!-- Active Section Header -->
+    <div class="section-banner">
+      <h2 id="active-heading">Science Chapters</h2>
+      <span id="visible-count" class="count-pill">12 Chapters</span>
+    </div>
+
+    <main id="notes-grid" class="grid"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
